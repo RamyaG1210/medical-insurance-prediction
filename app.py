@@ -6,10 +6,10 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
 
-with open(BASE_DIR / "models" / "linear_model.pkl", "rb") as f:
+with open(BASE_DIR / "linear_model.pkl", "rb") as f:
     lr_model = pickle.load(f)
 
-with open(BASE_DIR / "models" / "random_forest_model.pkl", "rb") as f:
+with open(BASE_DIR / "random_forest_model.pkl", "rb") as f:
     rf_model = pickle.load(f)
 
 st.set_page_config(page_title="Medical Insurance Prediction", page_icon="🏥")
